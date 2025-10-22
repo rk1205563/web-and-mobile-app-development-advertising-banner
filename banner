@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Agency Banner</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    :root {
+      --primary-foreground-color: #953553;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4f4f4;
+    }
+
+    .banner {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      padding: 60px 30px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 12px;
+      max-width: 1200px;
+      margin: 40px auto;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .banner-content {
+      max-width: 600px;
+    }
+
+    .banner h1 {
+      font-size: 2.5rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .banner p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .cta-button {
+      background-color: #ffb400;
+      color: #1e1e1e;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #e6a100;
+    }
+
+    .banner-image {
+      max-width: 500px;
+      flex: 1;
+      text-align: center;
+    }
+
+    .banner-image img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 768px) {
+      .banner {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .banner-content {
+        max-width: 100%;
+      }
+
+      .banner h1 {
+        font-size: 2rem;
+      }
+
+      .banner-image {
+        margin-bottom: 30px;
+      }
+    }
+    /* --------------------pricing card */
+    /* --- Global Styles & Layout --- */
+
+/* Use a clean, modern font */
+body {
+    background-color: #f4f7f6; /* Light, soft background */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container for the cards (Flexbox for a responsive grid) */
+.pricing-container {
+    display: flex;
+    flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+    gap: 30px; /* Space between cards */
+    max-width: 1100px;
+    padding: 20px;
+}
+
+/* --- Card Base Styling --- */
+.pricing-card {
+    flex: 1 1 300px; /* Allows cards to grow, shrink, and have a base width */
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Soft, modern shadow */
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effect */
+    position: relative; /* Needed for the "popular" badge positioning */
+}
+
+/* Hover effect to make them interactive and attractive */
+.pricing-card:hover {
+    transform: translateY(-10px); /* Lift the card slightly */
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Typography --- */
+.pricing-card h2 {
+    font-size: 1.8rem;
+    color: #1a202c; /* Darker heading color */
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.price {
+    font-size: 2.5rem; /* Large, bold price */
+    color: var(--primary-foreground-color); /* Primary color for the price */
+    font-weight: 900;
+    margin: 15px 0 30px 0;
+    display: block; /* Ensures it takes up its own line */
+}
+
+/* --- Features List --- */
+.features-list {
+    list-style: none; /* Remove default bullet points */
+    padding: 0;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.features-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f2f5; /* Subtle separator line */
+    color: #4a5568;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.features-list li:last-child {
+    border-bottom: none;
+}
+
+.features-list .icon {
+    margin-right: 10px;
+    color: #28a745; /* Green checkmark */
+    font-weight: 600;
+}
+
+/* --- Call to Action Button --- */
+.cta-button {
+    display: block;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-top: auto; /* Pushes the button to the bottom if content varies */
+    transition: background-color 0.3s ease, transform 0.1s ease;
+
+    /* Default (Starter/Enterprise) Button Style */
+    color: var(--primary-foreground-color);
+    border: 2px solid var(--primary-foreground-color);
+    background-color: transparent;
+}
+
+.cta-button:hover {
+    background-color: #e6f0ff; /* Light hover background */
+    transform: translateY(-2px);
+}
+
+/* --- "Popular" Card Special Styling --- */
+.pricing-card.popular {
+    transform: scale(1.05); /* Make it slightly larger */
+    border: 3px solid #ff6b6b; /* Accent border */
+    box-shadow: 0 15px 40px rgba(255, 107, 107, 0.2);
+    padding-top: 55px; /* Adjust padding for the badge */
+}
+
+/* Enhance hover for the popular card */
+.pricing-card.popular:hover {
+    transform: scale(1.08);
+    box-shadow: 0 20px 50px rgba(255, 107, 107, 0.3);
+}
+
+/* "Most Popular" Badge */
+.popular-badge {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Center the badge above the card */
+    background-color: #ff6b6b; /* Vibrant accent color */
+    color: white;
+    padding: 6px 15px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Popular Card CTA Button (Inverted) */
+.popular-cta {
+    background-color: #ff6b6b;
+    color: white;
+    border-color: #ff6b6b;
+}
+
+.popular-cta:hover {
+    background-color: #ff4757; /* Darker hover color */
+    border-color: #ff4757;
+    color: white;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 900px) {
+    .pricing-container {
+        flex-direction: column; /* Stack cards vertically on smaller screens */
+        align-items: center;
+    }
+
+    .pricing-card {
+        width: 100%;
+        max-width: 400px; /* Limit width for a better stacked look */
+        margin: 15px 0;
+    }
+}
+  </style>
+</head>
+<body>
+
+  <section class="banner">
+    <div class="banner-content">
+      <h1>We Build Websites & Apps That Drive Results</h1>
+      <p>Partner with our expert team to develop high-performance websites and mobile apps that elevate your brand and grow your business.</p>
+      <a href="#contact" class="cta-button">Get a Free Quote</a>
+    </div>
+    <div class="banner-image">
+      <img src="https://cdn-icons-png.flaticon.com/512/3845/3845731.png" alt="Digital Marketing Illustration">
+    </div>
+  </section>
+  <section class="pricing-section">
+    <div class="pricing-container">
+
+        <div class="pricing-card">
+            <h2>Starter</h2>
+            <p class="price">₹1,000 – ₹2,500</p>
+            <ul class="features-list">
+                <li><span class="icon">✓</span> Responsive Website</li>
+                <li><span class="icon">✓</span> Up to 5 Pages</li>
+                <li><span class="icon">✓</span> Basic SEO</li>
+            </ul>
+            <a href="#contact" class="cta-button">Get Started</a>
+        </div>
+
+        <div class="pricing-card popular">
+            <div class="popular-badge">Most Popular</div>
+            <h2>Professional</h2>
+            <p class="price">₹3,000 – ₹7,000</p>
+            <ul class="features-list">
+                <li><span class="icon">✓</span> Custom Design</li>
+                <li><span class="icon">✓</span> CMS Integration</li>
+                <li><span class="icon">✓</span> Basic Web App Features</li>
+            </ul>
+            <a href="#contact" class="cta-button popular-cta">Request Quote</a>
+        </div>
+
+        <div class="pricing-card">
+            <h2>Enterprise</h2>
+            <p class="price">Starting at ₹8,000</p>
+            <ul class="features-list">
+                <li><span class="icon">✓</span> Full-Stack Development</li>
+                <li><span class="icon">✓</span> API Integration</li>
+                <li><span class="icon">✓</span> Ongoing Support</li>
+            </ul>
+            <a href="#contact" class="cta-button">Book a Call</a>
+        </div>
+
+    </div>
+  </section>
+
+
+</body>
+</html>
